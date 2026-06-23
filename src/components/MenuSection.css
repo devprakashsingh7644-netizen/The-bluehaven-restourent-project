@@ -1,0 +1,131 @@
+.digital-menu {
+  background-color: var(--color-soft-cream);
+  color: var(--color-dark-navy);
+  position: relative;
+}
+
+.digital-menu::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/banquet.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  opacity: 0.05;
+  z-index: 0;
+}
+
+.digital-menu .container {
+  position: relative;
+  z-index: 1;
+}
+
+.digital-menu .section-title,
+.digital-menu .section-subtitle {
+  color: var(--color-dark-navy);
+}
+
+.menu-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.filter-btn {
+  background: var(--color-white);
+  border: 1px solid var(--color-royal-blue);
+  color: var(--color-royal-blue);
+  padding: 0.8rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--color-gold);
+  color: var(--color-dark-navy);
+  border-color: var(--color-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}
+
+.menu-items {
+  padding: 4rem;
+  background: var(--color-white);
+  border: 2px solid var(--color-gold);
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(11, 31, 58, 0.1);
+  position: relative;
+}
+
+.menu-items::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  pointer-events: none;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem 4rem;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item-info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.menu-item-info h4 {
+  color: var(--color-royal-blue);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.menu-dots {
+  flex-grow: 1;
+  border-bottom: 2px dotted rgba(11, 31, 58, 0.2);
+  margin: 0 15px;
+}
+
+.menu-price {
+  color: var(--color-gold);
+  font-weight: 700;
+  font-size: 1.3rem;
+  font-family: var(--font-body);
+}
+
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+  .menu-items {
+    padding: 2rem 1.5rem;
+  }
+}

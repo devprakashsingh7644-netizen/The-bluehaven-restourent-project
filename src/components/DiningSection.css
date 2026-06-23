@@ -1,0 +1,77 @@
+.dining {
+  background-color: var(--color-royal-blue);
+  color: var(--color-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.dining::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/fine_dining.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.dining .container {
+  position: relative;
+  z-index: 1;
+}
+
+.dining .section-title,
+.dining .section-subtitle {
+  color: var(--color-white);
+}
+
+.dining-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.dining-card {
+  text-align: center;
+  background: rgba(8, 18, 31, 0.6);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  transition: var(--transition-smooth);
+  padding: 3rem 2rem;
+}
+
+.dining-card:hover {
+  background: rgba(8, 18, 31, 0.8);
+  border-color: var(--color-gold);
+  transform: translateY(-5px);
+}
+
+.dining-icon {
+  font-size: 3rem;
+  color: var(--color-gold);
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  transition: var(--transition-smooth);
+}
+
+.dining-card:hover .dining-icon {
+  transform: scale(1.1);
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+.dining-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+}
+
+.dining-card p {
+  color: var(--color-soft-cream);
+  opacity: 0.9;
+}
